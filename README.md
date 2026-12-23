@@ -1,9 +1,8 @@
 
+
 <div align="center">
-
-
 <img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&height=200&section=header&text=Tanishka%20Savita&fontSize=50&fontColor=ffffff" width="100%"/>
-type=venom&color=0:DAA520,50:8A2BE2,100:DB7093&height=180&section=header&text=Tanishka%20Savita&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Data%20Analytics%20%7C%20Python%20%7C%20AI%20%26%20ML&descAlignY=65&descSize=17" width="100%"/>
+</div>
 
 <br/>
 
