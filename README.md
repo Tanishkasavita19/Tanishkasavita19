@@ -1,5 +1,3 @@
-
-
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&height=200&section=header&text=Tanishka%20Savita&fontSize=50&fontColor=ffffff" width="100%"/>
 </div>
