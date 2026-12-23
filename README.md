@@ -8,11 +8,15 @@
 
 <br/><br/>
 
+<div align="center">
+
 <a href="https://github.com/Tanishkasavita19">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
 </a>
-<img src="https://img.shields.io/badge/Focus-Data%20Analytics-blue?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Learning-Always-success?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Focus-Data_Analytics-blue?style=for-the-badge" />
+
+<img src="https://img.shields.io/badge/Learning-Always-success?style=for-the-badge" />
 
 </div>
 
